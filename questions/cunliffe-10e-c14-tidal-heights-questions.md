@@ -73,13 +73,16 @@ B. 1430.
 
 C. 1330.
 
-**My answer (A–C):**
+**My answer (A–C):** Define utc as the true time. So the clock is showing one
+hour later than the true time. To from what the clock shows to the true time you
+have to subtract one hour from it. To go from a true time to what the clock would
+show you add an hour. So the anwser is A.
 
 ### 6. Crossing midnight
 
 You plan to cross a sill at **0030 BST on 18 July**. Your prediction source uses UTC. Give the UTC date and time you must look up. Why could choosing the right clock time but the wrong date produce a misleading result?
 
-**My answer:**
+**My answer:** There is a one difference between BST and UTC times. Define true time as UTC. BST is UTC plus 1 hour, or I'll say BST is true time + 1 hour. Your planned arrival of 0030 BST must be converted the same time in true time. True time is BST -1. But that means in true time, our arrival is towards the end of the 17th July. Specifically 2330 UTC on 17th July. In other words this particularly example means we must use the previous date when consulting UTC data.
 
 ## Secondary ports — C14.S04
 
@@ -89,7 +92,7 @@ For a particular tide, the supplied secondary-port instructions say: **HW time: 
 
 What are the secondary port’s HW time and height? Apply only these supplied corrections.
 
-**My answer:**
+**My answer:** The secondary ports HW time the standard port's 1120 UTC plus 35 minutes = 1155 UTC. The height is a subtraction. I.e. 5.3 - 0.4 = 4.9m.
 
 ### 8. A correction between entries
 
@@ -108,7 +111,7 @@ B. 0935 UTC.
 
 C. 0950 UTC.
 
-**My answer (A–C):**
+**My answer (A–C):** B
 
 ## Tidal definitions — C14.S05
 
@@ -122,13 +125,15 @@ B. 2.6 m.
 
 C. 1.8 m.
 
-**My answer (A–C):**
+**My answer (A–C):** C
 
 ### 10. Height and range
 
 LW is **1.2 m** and the following HW is **5.7 m**, both above chart datum. State the range of that tide. Explain the difference between that range and the HW height.
 
-**My answer:**
+**My answer:** The change in height from LW to HW is 1.2 -> 5.7. The amount of
+change aka. range is therefore 4.5. The difference is that the range is a measure
+of difference in height whereas the HW height is a measure of one height.
 
 ### 11. What LAT leaves out
 
@@ -140,7 +145,7 @@ B. LAT is the mean of spring low waters; neap low waters normally fall below it.
 
 C. LAT includes the lowest weather-driven level, so a negative tide height indicates a datum error.
 
-**My answer (A–C):**
+**My answer (A–C):** A
 
 ## Intermediate tidal heights — C14.S06
 
@@ -150,7 +155,15 @@ For this exercise, assume a regular six-hour rise from LW **1.0 m at 0600** to H
 
 Estimate the height of tide at **0800**. Show the range and the fraction of it you used.
 
-**My answer:**
+**My answer:** 
+Range is 5.8 - 1.0 = 4.8m
+Thus one twelfth is 0.4m
+
+1 twelfth from 0600 to 0700
+2 twelfths from 0700 to 0800
+
+So 3 twelfths total = 1.2m rise
+Added to LW height -> 1 + 1.2 = 2.2m
 
 ### 13. Equal hours, unequal rise
 
@@ -162,7 +175,7 @@ B. The third-hour rise is three times the first-hour rise.
 
 C. The rises are equal because both intervals last one hour.
 
-**My answer (A–C):**
+**My answer (A–C):** B
 
 ## Tidal curves — C14.S07
 
@@ -177,6 +190,7 @@ B. 3.2 m.
 C. 3.5 m.
 
 **My answer (A–C):**
+The range is 4.9 - 9.9 = 4m. The fractional component of that is 0.65 * 4 = 2.6
 
 ### 15. Working backwards to a time
 
@@ -192,6 +206,12 @@ At what time does the curve first reach your required height? Explain how you se
 
 **My answer:**
 
+Range is 4m
+To reach 3m we need 2m higher than LW
+2m is half of range
+So the 0.5 fraction gives us 3 hours before HW
+I.e. 3 hours before 1400 = 1100
+
 ### 16. A prolonged high-water stand
 
 A port’s published local curve shows an extended stand near HW. A crew member instead uses the rule of twelfths, which predicts a substantial fall during part of that stand. Which estimate best represents the supplied information?
@@ -202,7 +222,7 @@ B. Use twelfths; a six-hour fall must have the same shape at every port.
 
 C. Average the two; the local curve and twelfths describe equally applicable shapes.
 
-**My answer (A–C):**
+**My answer (A–C):** A. Local knowledge wins.
 
 ## Non-astronomical factors in tide movements — C14.S08
 
@@ -216,7 +236,7 @@ B. Wind can move water away from this coast, and high pressure tends to depress 
 
 C. Air pressure changes tidal range but cannot change the water level at a given time.
 
-**My answer (A–C):**
+**My answer (A–C):** B
 
 ### 18. More water now, less clearance later
 
@@ -224,7 +244,10 @@ You anchor at HW. A local gauge shows the water is **0.6 m above the astronomica
 
 If you estimate the next LW depth by subtracting only the predicted astronomical fall from the depth measured now, will you overestimate or underestimate the remaining depth? By how much, assuming the forecast is realised?
 
-**My answer:**
+**My answer:** The drop in height by LW will be the sum of the predicted
+astronomical fall and the exceptional 0.6m additional height the guage reports.
+Your depth sounder is giving you depths from this elevated water height.
+So you will underestimate the remaining depth.
 
 ## The essence of a tidal height question — C14.S09
 
@@ -238,7 +261,9 @@ B. 2.3 m.
 
 C. 2.8 m.
 
-**My answer (A–C):**
+**My answer (A–C):** 0.5m of water is required to reach the height of the drying
+seabed. Your yacht itself requires an additional 1.9. And the exersise calls for
+an additional margin of 0.4. So the theoretical minimum you need is 2.8 .
 
 ### 20. Water above, water below
 
@@ -247,6 +272,10 @@ A bridge’s charted vertical clearance is explicitly stated to be **12.0 m abov
 What is the predicted clearance beneath the bridge? If you delay until the tide rises another metre, what happens to that clearance? Ignore bridge deflection and vessel motion.
 
 **My answer:**
+Clearance made relative to CD is 12 + 5 = 17m
+Reduced by today's tide heitht of 3 = 14m
+If the tide rises another meter it is further reduced by 1m = 13m
+
 
 ## Using tidal height calculations safely — C14.S10
 
@@ -263,6 +292,11 @@ B. Clearance remains 0.7 m, above the required 0.5 m.
 C. Clearance becomes 1.0 m, above the required 0.5 m.
 
 **My answer (A–C):**
+Nominal water depth at transit time is 0.9 + 1.8 = 2.7m.
+Depth below the keel is depth - draught = 2.7 - 2 = 0.7m.
+Local observations suggest less depth that reduce that by 0.3 giving a reduced
+depth below keel of 0.4. Therefore there will not be the required depth under
+the keel of 0.5.
 
 ### 22. An instantaneous depth
 
@@ -271,6 +305,13 @@ On a falling tide, you approach a shoal. Your sounder is explicitly configured t
 Explain the error. Does the current 0.8 m reading establish the clearance over the shoal ahead?
 
 **My answer:**
+The sounder is giving us the truth that matters. Albeit only for our current
+position, and not necessarily for the adjacent waters. So we know that right now
+we have 0.8m of water below the keel. For the purposes of judging if we have
+sufficient clearance, the as-is, right-now, acutally measure information is King.
+The predicted current tide height is irrelevant. However the sounder reading
+does not predict the clearance for the shoal ahead because the shoal is is 
+AHEAD not HERE.
 
 ## Integration
 
@@ -346,9 +387,17 @@ Describe the graphical process: where would you start, which lines would you dra
 
 **My answer:**
 
+### 29. More than three lines
+
+Refer to the Shoreham diagram above. In describing how to find a height or a time, we traced three straight reading lines. But those three lines alone are not enough: the construction depends on at least one other line.
+
+Which other line or lines are involved, and what role does each play in obtaining the answer?
+
+**My answer:**
+
 ## Coverage notes
 
-The original 24-question allocation is two questions each for S01–S04, three for S05, two for S06, three for S07, two each for S08–S10, and two integration questions. Questions 25–28 add written questions on the purpose of a published tidal height curve, the information needed to set up its diagonal line, and the graphical processes for finding the time at a required height and the height at an arrival time under C14.S07. Opening-material questions sample foundational relationships rather than verified content from those pages.
+The original 24-question allocation is two questions each for S01–S04, three for S05, two for S06, three for S07, two each for S08–S10, and two integration questions. Questions 25–29 add written questions on the purpose of a published tidal height curve, the information needed to set up its diagonal line, and the graphical processes for finding the time at a required height and the height at an arrival time, plus the roles of the lines involved, under C14.S07. Opening-material questions sample foundational relationships rather than verified content from those pages.
 
 The set samples depth and datum relationships, springs and neaps, selecting table entries, time conversion, supplied secondary-port corrections, drying heights, range, LAT, intermediate-height estimates, curve interpretation, weather effects, depth and overhead limits, and crossing windows. Further work could include actual published curve plotting, full secondary-port tables with height interpolation, choosing spring/neap curves under publication-specific instructions, lunar causes and timing of springs and neaps, and more complex local tidal regimes. No learner outcomes are recorded here.
 
