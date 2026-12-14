@@ -30,73 +30,73 @@ Before saving, apply the design rules and the five review checks in README secti
 
 ## Phases
 
-### 0. Write the batch runner
+### 0. Write the batch runner — DONE
 
 Copy the planning-phases runner into `scripts/run_phases.py`. Point it at this plan. Register phases 2–18 only, each with the exit gate below. Do not start the runner in this phase.
 
 **Exit gate:** `scripts/run_phases.py` exists and `python3 scripts/run_phases.py --help` exits 0.
 
-### 1. Chapter 15 — Tidal streams
+### 1. Chapter 15 — Tidal streams — DONE
 
 Write [questions/cunliffe-10e-c15-tidal-streams-questions.md](questions/cunliffe-10e-c15-tidal-streams-questions.md) from coverage-model C15 (printed pages 143–149; 11 questions is the target). Then stop. Wait for the user to try the set.
 
 **Exit gate:** `test -s questions/cunliffe-10e-c15-tidal-streams-questions.md`
 
-### 2. Chapter 16 — Traditional navigational inputs
+### 2. Chapter 16 — Traditional navigational inputs — DONE
 
 Write `questions/cunliffe-10e-c16-traditional-navigational-inputs-questions.md` from C16 (pages 150–161; target 18).
 
 **Exit gate:** `test -s questions/cunliffe-10e-c16-traditional-navigational-inputs-questions.md`
 
-### 3. Chapter 17 — The estimated position
+### 3. Chapter 17 — The estimated position — DONE
 
 Write `questions/cunliffe-10e-c17-the-estimated-position-questions.md` from C17 (pages 162–167; target 9).
 
 **Exit gate:** `test -s questions/cunliffe-10e-c17-the-estimated-position-questions.md`
 
-### 4. Chapter 18 — Classical position fixing
+### 4. Chapter 18 — Classical position fixing — DONE
 
 Write `questions/cunliffe-10e-c18-classical-position-fixing-questions.md` from C18 (pages 168–179; target 18).
 
 **Exit gate:** `test -s questions/cunliffe-10e-c18-classical-position-fixing-questions.md`
 
-### 5. Chapter 19 — Satellites and radar
+### 5. Chapter 19 — Satellites and radar — DONE
 
 Write `questions/cunliffe-10e-c19-satellites-and-radar-questions.md` from C19 (pages 180–199; target 30).
 
 **Exit gate:** `test -s questions/cunliffe-10e-c19-satellites-and-radar-questions.md`
 
-### 6. Chapter 20 — Course shaping
+### 6. Chapter 20 — Course shaping — DONE
 
 Write `questions/cunliffe-10e-c20-course-shaping-questions.md` from C20 (pages 200–206; target 11).
 
 **Exit gate:** `test -s questions/cunliffe-10e-c20-course-shaping-questions.md`
 
-### 7. Chapter 21 — Navigational strategy
+### 7. Chapter 21 — Navigational strategy — DONE
 
 Write `questions/cunliffe-10e-c21-navigational-strategy-questions.md` from C21 (pages 207–213; target 11).
 
 **Exit gate:** `test -s questions/cunliffe-10e-c21-navigational-strategy-questions.md`
 
-### 8. Chapter 22 — Passage planning
+### 8. Chapter 22 — Passage planning — DONE
 
 Write `questions/cunliffe-10e-c22-passage-planning-questions.md` from C22 (pages 214–221; target 16).
 
 **Exit gate:** `test -s questions/cunliffe-10e-c22-passage-planning-questions.md`
 
-### 9. Chapter 23 — Pilotage
+### 9. Chapter 23 — Pilotage — DONE
 
 Write `questions/cunliffe-10e-c23-pilotage-questions.md` from C23 (pages 222–229; target 12).
 
 **Exit gate:** `test -s questions/cunliffe-10e-c23-pilotage-questions.md`
 
-### 10. Chapter 24 — Passage navigation
+### 10. Chapter 24 — Passage navigation — DONE
 
 Write `questions/cunliffe-10e-c24-passage-navigation-questions.md` from C24 (pages 230–239; target 15).
 
 **Exit gate:** `test -s questions/cunliffe-10e-c24-passage-navigation-questions.md`
 
-### 11. Chapter 25 — Domestics of a passage
+### 11. Chapter 25 — Domestics of a passage — DONE
 
 Write `questions/cunliffe-10e-c25-domestics-of-a-passage-questions.md` from C25 (pages 240–243; target 7).
 
