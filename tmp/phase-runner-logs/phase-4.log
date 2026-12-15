@@ -1,0 +1,18 @@
+# description: Run phase 4: Chapter 18 — Classical position fixing
+# cwd: /Users/pete/repos/yachtmaster-learning-aide
+# exit_code: 0
+
+## stdout
+PHASE_RUNNER: PHASE_4_COMPLETE
+
+**What changed**
+- Added `questions/cunliffe-10e-c18-classical-position-fixing-questions.md`: 18 questions aligned with C18 (pp. 168–179) — 10 MC (1–10) then 8 written (11–18), sections S01–S05 plus two integration items (17–18), same layout as chapters 16–17.
+- Marked phase 4 as **— DONE** in `cursor-question-generation-plan.md`.
+
+**Verified**
+- Exit gate: `test -s` on the new file succeeds (238 lines).
+- Numbering runs 1–18; MC block precedes written; coverage note matches the model (4+4+2+3+3 section + 2 integration).
+
+
+## stderr
+

@@ -1,0 +1,20 @@
+# description: Run phase 3: Chapter 17 — The estimated position
+# cwd: /Users/pete/repos/yachtmaster-learning-aide
+# exit_code: 0
+
+## stdout
+PHASE_RUNNER: PHASE_3_COMPLETE
+
+**What changed**
+- Added `questions/cunliffe-10e-c17-the-estimated-position-questions.md`: 9 questions (7 section labels C17.S01–S07, 2 integration), matching C15/C16 layout — edition/page span, MC-first instructions with sessions **1–5** / **6–9**, blank `**My answer:**` lines, coverage note, no answer key.
+- Marked phase 3 as **— DONE** in `cursor-question-generation-plan.md`.
+
+**Verified**
+- Exit gate: `test -s questions/cunliffe-10e-c17-the-estimated-position-questions.md` passes (142 lines).
+- Structure: 5 MC then 4 written; target ~9 from coverage model; README-style subject-matter checks applied (including echo depth 6.5 + 3.1 − 0.5 = 9.1 m on Q5).
+
+**Skills (diagnostics):** `skill-firing-diagnostics` — loaded at start; plan file treated as sole scope; no commit per plan and your rules.
+
+
+## stderr
+

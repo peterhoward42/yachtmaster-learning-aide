@@ -1,0 +1,20 @@
+# description: Run phase 14: Chapter 28 — Tactics and navigation in heavy weather
+# cwd: /Users/pete/repos/yachtmaster-learning-aide
+# exit_code: 0
+
+## stdout
+PHASE_RUNNER: PHASE_14_COMPLETE
+
+**What changed**
+- Added `questions/cunliffe-10e-c28-tactics-and-navigation-in-heavy-weather-questions.md` with **8** topic questions per C28 (pages 264–268): **1** opening (C28.S01), **5** on navigation in poor conditions (C28.S02), and **2** integration items.
+- Layout matches recent chapters: MC **1–5** first, written **6–8** last, section labels from the coverage model, blank `**My answer:**` lines, instructions for two short sessions, and coverage notes (no answer key).
+- Marked phase **14** as **— DONE** in `cursor-question-generation-plan.md`.
+
+**What I verified**
+- Exit gate: `test -s` on the new file passes.
+- Eight numbered questions; MC block precedes written block as specified in the plan.
+- No git commit or push.
+
+
+## stderr
+

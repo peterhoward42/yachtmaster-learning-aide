@@ -1,0 +1,10 @@
+# description: Preflight Cursor agent authentication
+# cwd: /Users/pete/repos/yachtmaster-learning-aide
+# exit_code: 0
+
+## stdout
+AUTH_OK
+
+
+## stderr
+

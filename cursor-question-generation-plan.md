@@ -102,43 +102,43 @@ Write `questions/cunliffe-10e-c25-domestics-of-a-passage-questions.md` from C25 
 
 **Exit gate:** `test -s questions/cunliffe-10e-c25-domestics-of-a-passage-questions.md`
 
-### 12. Chapter 26 — Fog
+### 12. Chapter 26 — Fog — DONE
 
 Write `questions/cunliffe-10e-c26-fog-questions.md` from C26 (pages 244–249; target 9).
 
 **Exit gate:** `test -s questions/cunliffe-10e-c26-fog-questions.md`
 
-### 13. Chapter 27 — Collision avoidance in poor visibility
+### 13. Chapter 27 — Collision avoidance in poor visibility — DONE
 
 Write `questions/cunliffe-10e-c27-collision-avoidance-in-poor-visibility-questions.md` from C27 (pages 250–263; target 21).
 
 **Exit gate:** `test -s questions/cunliffe-10e-c27-collision-avoidance-in-poor-visibility-questions.md`
 
-### 14. Chapter 28 — Tactics and navigation in heavy weather
+### 14. Chapter 28 — Tactics and navigation in heavy weather — DONE
 
 Write `questions/cunliffe-10e-c28-tactics-and-navigation-in-heavy-weather-questions.md` from C28 (pages 264–268; target 8).
 
 **Exit gate:** `test -s questions/cunliffe-10e-c28-tactics-and-navigation-in-heavy-weather-questions.md`
 
-### 15. Chapter 29 — Damage control
+### 15. Chapter 29 — Damage control — DONE
 
 Write `questions/cunliffe-10e-c29-damage-control-questions.md` from C29 (pages 269–278; target 15).
 
 **Exit gate:** `test -s questions/cunliffe-10e-c29-damage-control-questions.md`
 
-### 16. Chapter 30 — Emergencies
+### 16. Chapter 30 — Emergencies — DONE
 
 Write `questions/cunliffe-10e-c30-emergencies-questions.md` from C30 (pages 279–287; target 14).
 
 **Exit gate:** `test -s questions/cunliffe-10e-c30-emergencies-questions.md`
 
-### 17. Chapter 31 — Man overboard
+### 17. Chapter 31 — Man overboard — DONE
 
 Write `questions/cunliffe-10e-c31-man-overboard-questions.md` from C31 (pages 288–294; target 11).
 
 **Exit gate:** `test -s questions/cunliffe-10e-c31-man-overboard-questions.md`
 
-### 18. Chapter 32 — Weather
+### 18. Chapter 32 — Weather — DONE
 
 Write `questions/cunliffe-10e-c32-weather-questions.md` from C32 (pages 295–304; target 18).
 

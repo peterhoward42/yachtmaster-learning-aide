@@ -27,7 +27,7 @@ B. **0900–1500**, while the tide is falling at the marina.
 
 C. **0700–0900**, either side of high water at the headland.
 
-**My answer (A–C):**
+**My answer (A–C): A**
 
 ## Tide-induced sea states — C15.S02
 

@@ -1,0 +1,19 @@
+# description: Run phase 17: Chapter 31 — Man overboard
+# cwd: /Users/pete/repos/yachtmaster-learning-aide
+# exit_code: 0
+
+## stdout
+PHASE_RUNNER: PHASE_17_COMPLETE
+
+**What changed**
+- Added `questions/cunliffe-10e-c31-man-overboard-questions.md`: 11 questions on C31 (pages 288–294) per the coverage model — opening roles, reach-turn-reach, crash stop, bringing the casualty aboard, SAR, plus two integration items. Layout matches chapter 30: 7 MC (1–7), 4 written (8–11), session groupings, blank answers, coverage note, no answer key.
+- Marked phase 17 as **— DONE** in `cursor-question-generation-plan.md`.
+
+**Verified**
+- Exit gate: `test -s questions/cunliffe-10e-c31-man-overboard-questions.md` passes.
+- Question count: 11 numbered items; MC block then written block as specified.
+- No commit or push.
+
+
+## stderr
+

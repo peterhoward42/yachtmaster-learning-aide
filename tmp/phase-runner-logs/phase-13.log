@@ -1,0 +1,20 @@
+# description: Run phase 13: Chapter 27 — Collision avoidance in poor visibility
+# cwd: /Users/pete/repos/yachtmaster-learning-aide
+# exit_code: 0
+
+## stdout
+PHASE_RUNNER: PHASE_13_COMPLETE
+
+**What changed**
+- Added [`questions/cunliffe-10e-c27-collision-avoidance-in-poor-visibility-questions.md`](questions/cunliffe-10e-c27-collision-avoidance-in-poor-visibility-questions.md): 21 questions (pages 250–263) aligned with the coverage model — lookout (2), AIS (4), digital radar (2), display options (2), simple collision avoidance (2), MARPA (4), radar tips (3), plus 2 integration items.
+- Layout matches the C14/C26 pattern: instructions, MC block **1–11** then written **12–21**, section labels `C27.S01`–`S07`, `**My answer:**` lines, coverage notes, no answer key.
+- Marked phase 13 as **— DONE** in [`cursor-question-generation-plan.md`](cursor-question-generation-plan.md).
+
+**Verified**
+- Exit gate: `test -s` on the new file passes.
+- Exactly **21** numbered questions; MC-first / written-last and four-session grouping in the instructions.
+- No commit or push.
+
+
+## stderr
+

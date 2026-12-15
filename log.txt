@@ -1,20 +1,5 @@
-yachting
 
-o  do a new section
-	*  build a content map and density map
-	*  choose addressing and move / rename first pass accordingly
-	*  make next section stab for a similar sized subsection elsewhere
-	o  work through making more sections
-
-Read /Users/pete/repos/yachtmaster-learning-aide
-Then assess my answers to your questions in questions/cunliffe-10e-c13-aids-to-navigation-questions.md
-
-Read /Users/pete/repos/yachtmaster-learning-aide then compose a starter set of questions for the
-efficient sailing chapter.
-
-This question is about Tom Cunliffe's The Complete Yachtmaster . Specifically if you can find out what
-scope the chapter entitled "Navigation – an introduction" has? I'm looking for a simple breakdown into
-topics on which to design some questions for someone who has read just this chapter.
+Read /Users/pete/repos/yachtmaster-learning-aide/README.md
 
 Extra useful learning tactics
 - better familiarity of chartplotters and of apps like SavvyNavvy

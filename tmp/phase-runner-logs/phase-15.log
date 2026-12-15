@@ -1,0 +1,20 @@
+# description: Run phase 15: Chapter 29 — Damage control
+# cwd: /Users/pete/repos/yachtmaster-learning-aide
+# exit_code: 0
+
+## stdout
+PHASE_RUNNER: PHASE_15_COMPLETE
+
+**What changed**
+- Added [`questions/cunliffe-10e-c29-damage-control-questions.md`](questions/cunliffe-10e-c29-damage-control-questions.md): 15 topic-based questions for chapter 29 (pages 269–278), aligned with the coverage model—13 section questions (C29.S01–S07) plus 2 integration items (14–15).
+- Questions **1–8** are multiple choice; **9–15** are short written answers. Session groupings match the c24 pattern (1–4, 5–8, 9–15).
+- Marked phase **15** as **— DONE** in [`cursor-question-generation-plan.md`](cursor-question-generation-plan.md).
+
+**Verified**
+- Exit gate: `test -s` passes (file exists and is non-empty).
+- Exactly **15** numbered questions (`grep` on `^### [0-9]`).
+- Furniture matches prior chapters: edition/pages, instructions, section labels, `**My answer:**` lines, coverage notes, no answer key.
+
+
+## stderr
+

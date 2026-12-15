@@ -1,0 +1,18 @@
+# description: Run phase 2: Chapter 16 — Traditional navigational inputs
+# cwd: /Users/pete/repos/yachtmaster-learning-aide
+# exit_code: 0
+
+## stdout
+PHASE_RUNNER: PHASE_2_COMPLETE
+
+**What changed**
+- Added `questions/cunliffe-10e-c16-traditional-navigational-inputs-questions.md`: 18 topic questions for C16 (pages 150–161), aligned with the coverage model — MC **1–10** (compass through depth), written **11–18** (including two integration items), section labels, session instructions, blank `**My answer:**` lines, coverage notes, no answer key.
+- Marked phase 2 as **— DONE** in `cursor-question-generation-plan.md`.
+
+**Verified**
+- Exit gate: `test -s` on the new file passes.
+- Exactly **18** numbered questions (`### 1`–`### 18`), MC block before written block, per plan furniture (edition/pages, instructions, integration metadata, no confidence tracking).
+
+
+## stderr
+

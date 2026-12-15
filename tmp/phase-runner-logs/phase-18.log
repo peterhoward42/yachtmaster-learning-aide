@@ -1,0 +1,18 @@
+# description: Run phase 18: Chapter 32 — Weather
+# cwd: /Users/pete/repos/yachtmaster-learning-aide
+# exit_code: 0
+
+## stdout
+PHASE_RUNNER: PHASE_18_COMPLETE
+
+**What changed**
+- Added [`questions/cunliffe-10e-c32-weather-questions.md`](questions/cunliffe-10e-c32-weather-questions.md): 18 topic-based questions for C32 (pp. 295–304) — 12 MC (C32.S01–S12) then 6 written (S13–S16 plus two integration), with instructions, section labels, blank `**My answer:**` lines, and a coverage note (no answer key).
+- Marked phase 18 as **— DONE** in [`cursor-question-generation-plan.md`](cursor-question-generation-plan.md).
+
+**Verified**
+- Exit gate: `test -s questions/cunliffe-10e-c32-weather-questions.md` passes (292 lines).
+- Numbering runs 1–18; furniture matches recent chapter files (MC-first order, four session bands, disclaimers).
+
+
+## stderr
+

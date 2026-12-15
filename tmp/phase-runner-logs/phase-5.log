@@ -1,0 +1,20 @@
+# description: Run phase 5: Chapter 19 — Satellites and radar
+# cwd: /Users/pete/repos/yachtmaster-learning-aide
+# exit_code: 0
+
+## stdout
+PHASE_RUNNER: PHASE_5_COMPLETE
+
+**What changed**
+- Added [`questions/cunliffe-10e-c19-satellites-and-radar-questions.md`](questions/cunliffe-10e-c19-satellites-and-radar-questions.md): 30 topic-based questions for C19 (pages 180–199), aligned to the coverage model sections S01–S07 plus two integration items.
+- Layout matches the c18 pattern: intro and coverage disclaimer, instructions (18 MC then 12 written, sessions **1–7 / 8–14 / 15–18 / 19–30**), section labels, blank `**My answer:**` lines, no answer key, coverage notes.
+- Marked phase 5 as **— DONE** in [`cursor-question-generation-plan.md`](cursor-question-generation-plan.md).
+
+**Verified**
+- Exit gate: `test -s questions/cunliffe-10e-c19-satellites-and-radar-questions.md` succeeded (408 lines, 30 numbered questions).
+- Section counts match the model (1+2+2+6+9+4+4+2 integration = 30).
+- No git commit or push.
+
+
+## stderr
+

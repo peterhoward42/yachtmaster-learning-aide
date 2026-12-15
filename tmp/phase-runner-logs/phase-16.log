@@ -1,0 +1,20 @@
+# description: Run phase 16: Chapter 30 — Emergencies
+# cwd: /Users/pete/repos/yachtmaster-learning-aide
+# exit_code: 0
+
+## stdout
+PHASE_RUNNER: PHASE_16_COMPLETE
+
+**What changed**
+- Added [`questions/cunliffe-10e-c30-emergencies-questions.md`](questions/cunliffe-10e-c30-emergencies-questions.md): 14 questions per C30 (pages 279–287), aligned with the coverage model sections (opening, lifeboat, helicopter, first on scene, liferaft, pyrotechnics) plus two integration items.
+- Matches the C29-style layout: edition/page header, MC-first instructions with sessions **1–4 / 5–8 / 9–14**, blank `**My answer:**` lines, no answer key, coverage note.
+- Marked **### 16. Chapter 30 — Emergencies — DONE** in [`cursor-question-generation-plan.md`](cursor-question-generation-plan.md).
+
+**Verified**
+- Phase exit gate: `test -s` passes on the new file.
+- Exactly **14** numbered questions (8 multiple-choice, 6 written).
+- No commit or push.
+
+
+## stderr
+

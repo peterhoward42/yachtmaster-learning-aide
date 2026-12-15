@@ -1,0 +1,19 @@
+# description: Run phase 12: Chapter 26 — Fog
+# cwd: /Users/pete/repos/yachtmaster-learning-aide
+# exit_code: 0
+
+## stdout
+PHASE_RUNNER: PHASE_12_COMPLETE
+
+**What changed**
+- Added [`questions/cunliffe-10e-c26-fog-questions.md`](questions/cunliffe-10e-c26-fog-questions.md): 9 topic questions for C26 (pages 244–249) — 5 MC then 4 written, sessions **1–5** / **6–9**, sections C26.S01–S03 plus two integration items, coverage notes, no answer key.
+- Marked phase 12 as **— DONE** in [`cursor-question-generation-plan.md`](cursor-question-generation-plan.md).
+
+**Verified**
+- Exit gate: `test -s questions/cunliffe-10e-c26-fog-questions.md` passes (146 lines, 9 numbered questions).
+- Structure matches the plan and C17/C25 furniture: edition/pages, instructions (MC-first order), section labels, blank `**My answer:**` lines, coverage allocation 2+2+3+2 integration.
+- No commit or push.
+
+
+## stderr
+

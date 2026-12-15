@@ -190,7 +190,8 @@ B. 3.2 m.
 C. 3.5 m.
 
 **My answer (A–C):**
-The range is 4.9 - 9.9 = 4m. The fractional component of that is 0.65 * 4 = 2.6
+The range is 4.9 - 0.9 = 4m. The fractional component of that is 0.65 * 4 = 2.6
+Addition the fractional component to LW gives 0.9 + 2.6 = 3.5
 
 ### 15. Working backwards to a time
 
@@ -324,6 +325,11 @@ At anchoring time, the sounder displays **4.6 m below the waterline**. Your drau
 What under-keel clearance do you predict at LW? Does this meet an exercise requirement of **0.5 m**? Show enough working to distinguish the fall of tide from the LW height.
 
 **My answer:**
+At time now, the real clearance below the keel is 4.6 - 1.8 = 2.8m. The degree to
+which the clearnance will be reduced can be found by subtracting the predicted
+lowering of the tide. That drop is 3.8 - 1.2 = 2.6m. Hence the real clearance at
+the LW time is 2.8 - 2.6 = 0.2m. That is too little clearance to satisfy the 0.5
+minimum called for.
 
 ### 24. A crossing window with two limits
 
@@ -345,6 +351,26 @@ Give the interval on the yacht’s clock during which both limits are met. Expla
 
 **My answer:**
 
+- Noting that tide is rising during the interval of interest.
+- Use an algebraic rather than graphical interpolation as follows.
+- The tide rise per hour in this case is linear at 0.8m per hour.
+- Working until further notice in UTC, the height (from chart datum) at 
+  time t is thus 
+  h = 2.0 + 0.8 * (t - 0900)
+  rearranging gives the time at which a given height will be present
+  t = 0900 + (h-2) / 0.8
+
+- The sufficient height for the sill of 2.4 is therefore reached at 09h30 
+- The max height for clearance under the bridge of 3.2 is reached at 10h30
+
+- The UTC time range is thus between 09h30 and 10h30
+- To convert to what the yacht's clock will be showing at those times add one
+  hour
+- So the window in BST terms is 10h30 and 11h30
+
+- Waiting is pointless because this is an interval constrained by both a min and
+  a max.
+
 ## Additional diagram questions — C14.S07
 
 ### 25. What is a tidal height curve for?
@@ -357,6 +383,10 @@ What is the purpose of a diagram like this? Describe the two typical questions y
 
 **My answer:**
 
+The purpose is to being able to work out how the tide change will change over a
+given time window at a given place. You can ask it for a height for a given time,
+or a time for a given height.
+
 Diagram source: [Admiralty chart folio 5605, updated July 2023, page 14](https://assets.admiralty.co.uk/public/documents/2023-08/5605%202023%20July.pdf#page=14). This is a published Shoreham curve, rather than an invented training diagram.
 
 ### 26. Setting up the diagonal line
@@ -366,6 +396,9 @@ Refer to the Shoreham diagram above. Before using it for a particular tide on a 
 What specific information do you need to draw this line? If there is more than one high water or low water that day, explain which entries you would choose for the period you are investigating.
 
 **My answer:**
+The predicted heights of both high water and low water for your place on the day
+of your passage. When there is more than one high or low water predicted on that
+day, choose those that fall with the time envelope of your passage.
 
 ### 27. Finding the time for a required height
 
@@ -377,6 +410,16 @@ Describe the graphical process you would use: where would you start, which lines
 
 **My answer:**
 
+- Find the height of interest along the top horizontal line.
+- Project it vertically down to where it meets your drawn todays diagonal.
+- The project it horizontally across to either the flood tide curve or the ebb
+  tide curve.
+- Where it meets the curve project downwards to the bottom where you have written
+  today's times of day to find the time result you require.
+- If the intersections with curves would vary significantly between the full
+  spring curve vs the dashed neap curve - use a rough interpolation according
+  where you are today on the spring/neap cycle.
+
 ### 28. Finding the height at an arrival time
 
 Refer to the Shoreham diagram above. Assume you have drawn the diagonal line for the relevant tide, entered the day's clock times beneath the time axis, and selected the appropriate curve. Your arrival time uses the same time reference as those clock times.
@@ -386,12 +429,19 @@ You plan to arrive at Shoreham at a specified time that day. How would you use t
 Describe the graphical process: where would you start, which lines would you draw or follow, and where would you read off the height? No numerical calculation is required.
 
 **My answer:**
+- Position and interesect the lines and the curves in the reverse order to
+that of the previous question - so as to start with a time of day on the bottom
+axis, and end up with a height on the top axis.
 
 ### 29. More than three lines
 
 Refer to the Shoreham diagram above. In describing how to find a height or a time, we traced three straight reading lines. But those three lines alone are not enough: the construction depends on at least one other line.
 
 Which other line or lines are involved, and what role does each play in obtaining the answer?
+
+The required line is the one that adapts or configures the diagram to reflect
+today specificially. The diagonal between the low and high water predicted
+heights TODAY on the lower and upper axis respectively.
 
 **My answer:**
 
